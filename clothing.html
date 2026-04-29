@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" class="logo">
+    <h1>Clothing</h1>
+</header>
+
+<nav>
+    <a href="main.html">Home</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="books.html">Books</a>
+    <a href="cart.html">Cart</a>
+</nav>
+
+<section class="products">
+
+<article>
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop">
+    <h2>T-Shirt</h2>
+    <p>Price: 2500 DA</p>
+    <p>Comfortable cotton T-shirt.</p>
+    <input type="number" value="1" min="1" id="c1">
+    <button onclick="addToCart('T-Shirt',2500,'c1')">Add to Cart</button>
+</article>
+
+<article>
+    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop">
+    <h2>Jacket</h2>
+    <p>Price: 8500 DA</p>
+    <p>Winter jacket.</p>
+    <input type="number" value="1" min="1" id="c2">
+    <button onclick="addToCart('Jacket',8500,'c2')">Add to Cart</button>
+</article>
+
+<article>
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+    <h2>Shoes</h2>
+    <p>Price: 6000 DA</p>
+    <p>Sport shoes.</p>
+    <input type="number" value="1" min="1" id="c3">
+    <button onclick="addToCart('Shoes',6000,'c3')">Add to Cart</button>
+</article>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

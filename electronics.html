@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" class="logo">
+    <h1>Electronics</h1>
+</header>
+
+<nav>
+    <a href="main.html">Home</a>
+    <a href="clothing.html">Clothing</a>
+    <a href="books.html">Books</a>
+    <a href="cart.html">Cart</a>
+</nav>
+
+<aside class="left-aside">
+    <marquee direction="up">
+        Return accepted within 7 days.<br>
+        Free delivery for orders above 5000 DA.<br>
+        Original products guaranteed.
+    </marquee>
+</aside>
+
+<aside class="right-aside">
+    <h3>Cart Summary</h3>
+    <p>Items: <span id="cart-count">0</span></p>
+    <p>Total: <span id="cart-total">0</span> DA</p>
+</aside>
+
+<section class="products">
+
+<article>
+    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1200&auto=format&fit=crop">
+    <h2>Laptop</h2>
+    <p>Price: 120000 DA</p>
+    <p>High performance laptop.</p>
+
+    <input type="number" value="1" min="1" id="q1">
+
+    <button onclick="addToCart('Laptop',120000,'q1')">
+        Add to Cart
+    </button>
+</article>
+
+<article>
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop">
+    <h2>Smart Phone</h2>
+    <p>Price: 70000 DA</p>
+    <p>Latest Android smartphone.</p>
+
+    <input type="number" value="1" min="1" id="q2">
+
+    <button onclick="addToCart('Phone',70000,'q2')">
+        Add to Cart
+    </button>
+</article>
+
+<article>
+    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200&auto=format&fit=crop">
+    <h2>Headphones</h2>
+    <p>Price: 10000 DA</p>
+    <p>Wireless headphones.</p>
+
+    <input type="number" value="1" min="1" id="q3">
+
+    <button onclick="addToCart('Headphones',10000,'q3')">
+        Add to Cart
+    </button>
+</article>
+
+</section>
+
+<footer>
+    <button onclick="checkout()">Checkout</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
